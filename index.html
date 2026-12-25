@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // 规范化 URL：合并多余斜杠并去掉末尾 /（/llm2jev-sdd/ -> /llm2jev-sdd）
+      (function () {
+        var p = location.pathname.replace(/\/{2,}/g, '/');
+        if (p.length > 1 && p.endsWith('/')) {
+          p = p.slice(0, -1);
+        }
+        if (p !== location.pathname) {
+          history.replaceState(null, '', p + location.search + location.hash);
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/llm2jev-sdd/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/llm2jev-sdd/favicon-32x32.png?v=2" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/llm2jev-sdd/favicon.png?v=2" />
+    <link rel="apple-touch-icon" href="/llm2jev-sdd/favicon.png?v=2" />
+    <title>SDD LLM2Jev | Tencent</title>
+    <link rel="canonical" href="https://tencent-aipd.github.io/llm2jev-sdd" />
+    <meta
+      name="description"
+      content="Self Decision Distillation (SDD): Distilling autoregressive LLM reasoning into single-pass Jev-like typed decision models — reaching frontier-level performance (71.2 Orak Avg) with a 4B model, ~40x faster and 284x cheaper than GPT-6.2 Sol, 0 output tokens."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tencent-aipd.github.io/llm2jev-sdd" />
+    <meta
+      property="og:title"
+      content="Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making"
+    />
+    <meta
+      property="og:description"
+      content="Distilling autoregressive LLM reasoning into single-pass Jev-like typed decision models — frontier-level performance (71.2 Orak Avg) with a 4B model, ~40× faster and 284× cheaper than GPT-6.2 Sol, 0 output tokens."
+    />
+    <meta property="og:image" content="https://tencent-aipd.github.io/llm2jev-sdd/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Self Decision Distillation (SDD · LLM2Jev)"
+    />
+    <meta
+      name="twitter:description"
+      content="Single-pass 4B Jev model reaching performance comparable to frontier reasoning LLMs across 9 Orak games — ~40× faster, 284× cheaper, 0 output tokens."
+    />
+    <meta name="twitter:image" content="https://tencent-aipd.github.io/llm2jev-sdd/og-cover.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <script type="module" crossorigin src="/llm2jev-sdd/assets/index-rUy7JoeE.js"></script>
+    <link rel="modulepreload" crossorigin href="/llm2jev-sdd/assets/react-CI6SGl1L.js">
+    <link rel="modulepreload" crossorigin href="/llm2jev-sdd/assets/motion-DuBHkqzr.js">
+    <link rel="modulepreload" crossorigin href="/llm2jev-sdd/assets/icons-DzdYkjni.js">
+    <link rel="stylesheet" crossorigin href="/llm2jev-sdd/assets/index-wNm1LvHl.css">
+  </head>
+  <body class="bg-white text-[#0D0E12] antialiased selection:bg-[#0D0E12] selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>
